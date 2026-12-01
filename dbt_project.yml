@@ -17,5 +17,5 @@ models:
   evergreen_sfr:
     staging:
       +materialized: view
-    marts:
+    mart:
       +materialized: table
