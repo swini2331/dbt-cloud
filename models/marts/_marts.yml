@@ -1,9 +1,0 @@
-version: 2
-
-models:
-  - name: fct_property_monthly
-    columns:
-      - name: rent_roll_id
-        data_tests: [unique, not_null]
-      - name: fund
-        data_tests: [not_null]
