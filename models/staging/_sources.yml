@@ -1,0 +1,11 @@
+version: 2
+
+sources:
+  - name: raw
+    database: REAL_ESTATE_DB
+    schema: RAW
+    tables:
+      - name: properties
+      - name: leases
+      - name: rent_payments
+      - name: work_orders
