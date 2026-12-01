@@ -1,0 +1,15 @@
+version: 2
+
+sources:
+  - name: pms
+    database: REAL_ESTATE_DB
+    schema: PMS
+    tables:
+      - name: PROPERTIES
+      - name: LEASES
+
+  - name: market_data
+    database: REAL_ESTATE_DB
+    schema: MARKET_DATA
+    tables:
+      - name: RENT_INDEX

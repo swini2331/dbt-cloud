@@ -1,0 +1,25 @@
+version: 2
+
+models:
+  - name: stg_properties
+    description: Cleaned property information from the PMS system.
+    columns:
+      - name: PROPERTY_ID
+        tests:
+          - not_null
+          - unique
+
+  - name: stg_leases
+    description: Cleaned lease information from the PMS system.
+    columns:
+      - name: LEASE_ID
+        tests:
+          - not_null
+          - unique
+
+  - name: stg_rent_index
+    description: Cleaned monthly market rent information.
+    columns:
+      - name: ZIP_CODE
+        tests:
+          - not_null

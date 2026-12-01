@@ -1,5 +1,31 @@
-# you shouldn't commit these into source control
-# these are the default directory names, adjust/add to fit your needs
-target/
-dbt_packages/
-logs/
+name: 'evergreen_residential'
+
+version: '1.0.0'
+
+config-version: 2
+
+profile: 'default'
+
+model-paths: ["models"]
+
+analysis-paths: ["analyses"]
+
+test-paths: ["tests"]
+
+seed-paths: ["seeds"]
+
+macro-paths: ["macros"]
+
+snapshot-paths: ["snapshots"]
+
+target-path: "target"
+
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  evergreen_residential:
+    staging:
+      +materialized: view
+dbt_internal_packages/

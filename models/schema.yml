@@ -1,0 +1,42 @@
+
+version: 2
+
+models:
+
+  - name: int_property_monthly
+    columns:
+      - name: property_id
+        data_tests:
+          - not_null
+
+      - name: report_month
+        data_tests:
+          - not_null
+
+  - name: mart_market_monthly
+    columns:
+      - name: report_month
+        data_tests:
+          - not_null
+
+      - name: market
+        data_tests:
+          - not_null
+
+      - name: fund
+        data_tests:
+          - not_null
+
+  - name: mart_below_market_properties
+    columns:
+      - name: property_id
+        data_tests:
+          - not_null
+
+      - name: market_rent
+        data_tests:
+          - not_null
+
+      - name: in_place_rent
+        data_tests:
+          - not_null
